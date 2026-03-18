@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diagnóstico Empresarial 360°</title>
+    <title>Diagnóstico Empresarial 2026</title>
     
     <!-- Google Fonts: Inter & Playfair Display -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,6 +19,24 @@
     <!-- Styles & Script -->
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1631112531362323');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1631112531362323&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
 </head>
 <body>
 
@@ -29,8 +47,13 @@
                 <div class="logo-placeholder">
                     <span class="icon">📈</span>
                 </div>
-                <h1 class="main-title">Diagnóstico Empresarial 360°</h1>
-                <p class="subtitle">Descubra em poucos minutos os pontos fortes e gargalos da sua empresa.</p>
+                <h1 class="main-title">Diagnóstico Empresarial 2026</h1>
+                <p class="subtitle">O quanto seu negócio está preparado para crescer?</p>
+                <ul style="text-align:left; color: var(--color-text-muted); margin: 1.5rem 0; padding-left: 1.2rem; line-height: 2;">
+                    <li>Onde está o gargalo do seu negócio</li>
+                    <li>O que está limitando seu crescimento</li>
+                    <li>O que precisa ser ajustado para crescer em 2026</li>
+                </ul>
                 <button id="btn-start" class="btn btn-primary btn-large">
                     Começar diagnóstico
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -67,8 +90,8 @@
                 
                 <div class="slider-container">
                     <div class="slider-labels">
-                        <span>Discordo<br>Totalmente (0)</span>
-                        <span>Concordo<br>Totalmente (10)</span>
+                        <span>Muito fraco<br>Inexistente (0)</span>
+                        <span>Excelente<br>Totalmente estruturado (10)</span>
                     </div>
                     <input type="range" id="answer-slider" min="0" max="10" value="5" step="1" class="slider">
                     <div class="current-value-display">
@@ -125,8 +148,8 @@
         <div class="container result-container fade-in">
             
             <header class="result-header">
-                <h2>Seu Radar Estratégico</h2>
-                <p>Aqui está o diagnóstico 360° da sua empresa organizado por pilares essenciais.</p>
+                <h2>Seu Diagnóstico 2026</h2>
+                <p>Veja como está seu negócio e o que precisa ser ajustado para crescer.</p>
             </header>
 
             <div class="result-grid">
@@ -162,9 +185,10 @@
                 </div>
             </div>
 
+            <div id="cta-section"></div>
+
             <div class="result-actions">
                 <button id="btn-download-pdf" class="btn btn-primary btn-large cta-pulse">Baixar Meu Diagnóstico (PDF)</button>
-                <button class="btn btn-secondary btn-large">Quero um diagnóstico estratégico completo</button>
                 <button id="btn-restart" class="btn btn-text">Refazer teste</button>
             </div>
 
