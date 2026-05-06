@@ -26,6 +26,8 @@ export default async function handler(req, res) {
         <p><strong>Empresa:</strong> ${leadData.company}</p>
         <p><strong>Email:</strong> ${leadData.email}</p>
         <p><strong>Telefone:</strong> ${leadData.phone}</p>
+        <p><strong>Faturamento Mensal:</strong> ${leadData.revenue}</p>
+        <p><strong>Objetivo Principal:</strong> ${leadData.objective}</p>
       `,
       attachments: [
         {
